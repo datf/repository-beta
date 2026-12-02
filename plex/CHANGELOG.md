@@ -1,5 +1,3 @@
 ## What’s changed
 
-## ⬆️ Dependency updates
-
-- ⬆️ Update ghcr.io/hassio-addons/debian-base Docker tag to v9.6.0 @[renovate[bot]](https://github.com/apps/renovate) (#15)
+* ⬆️ Update plexmediaserver to v1.43.6.11212-fa660d0cd
