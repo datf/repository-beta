@@ -2,4 +2,4 @@
 
 ## ⬆️ Dependency updates
 
-- ⬆️ Update ghcr.io/hassio-addons/debian-base Docker tag to v9.6.0 @[renovate[bot]](https://github.com/apps/renovate) ([#4](https://github.com/datf/app-crowdsec/pull/4))
+- ⬆️ Update crowdsecurity/crowdsec to v1.8.3 @[renovate[bot]](https://github.com/apps/renovate) ([#5](https://github.com/datf/app-crowdsec/pull/5))
