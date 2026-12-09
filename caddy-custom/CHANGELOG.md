@@ -2,4 +2,4 @@
 
 ## ⬆️ Dependency updates
 
-- ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v21.1.1 @[renovate[bot]](https://github.com/apps/renovate) ([#34](https://github.com/datf/hassio-caddy-custom/pull/34))
+- ⬆️ Update docker.io/library/golang Docker tag to v1.27.5 @[renovate[bot]](https://github.com/apps/renovate) ([#35](https://github.com/datf/hassio-caddy-custom/pull/35))
