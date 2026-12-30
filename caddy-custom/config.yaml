@@ -1,5 +1,5 @@
 name: Caddy Custom
-version: 1.4.6
+version: 1.4.7
 slug: caddy-custom
 description: Customizable Caddy server
 url: https://github.com/datf/hassio-caddy-custom

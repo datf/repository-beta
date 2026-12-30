@@ -2,4 +2,5 @@
 
 ## ⬆️ Dependency updates
 
-- ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v22 @[renovate[bot]](https://github.com/apps/renovate) ([#36](https://github.com/datf/hassio-caddy-custom/pull/36))
+- ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v22.0.1 @[renovate[bot]](https://github.com/apps/renovate) (#37)
+- ⬆️ Update hassio-addons/workflows action to v5.0.1 @[renovate[bot]](https://github.com/apps/renovate) (#38)
