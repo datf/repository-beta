@@ -1,3 +1,7 @@
 ## What’s changed
 
-* ⬆️ Update plexmediaserver to v1.43.6.11212-fa660d0cd
+- Sync upstream main @datf (#19)
+
+## ⬆️ Dependency updates
+
+- ⬆️ Update hassio-addons/workflows action to v5.0.1 @[renovate[bot]](https://github.com/apps/renovate) (#17)
