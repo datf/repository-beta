@@ -1,7 +1,5 @@
 ## What’s changed
 
-- Sync upstream main @datf (#19)
-
 ## ⬆️ Dependency updates
 
-- ⬆️ Update hassio-addons/workflows action to v5.0.1 @[renovate[bot]](https://github.com/apps/renovate) (#17)
+- ⬆️ Update ghcr.io/hassio-addons/debian-base Docker tag to v9.7.0 @[renovate[bot]](https://github.com/apps/renovate) (#20)
