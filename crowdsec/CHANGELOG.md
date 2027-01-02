@@ -2,5 +2,4 @@
 
 ## ⬆️ Dependency updates
 
-- ⬆️ Update hassio-addons/workflows action to v5.0.1 @[renovate[bot]](https://github.com/apps/renovate) (#6)
-- ⬆️ Update hassio-addons/workflows action to v6 @[renovate[bot]](https://github.com/apps/renovate) (#7)
+- ⬆️ Update ghcr.io/hassio-addons/debian-base Docker tag to v9.7.0 @[renovate[bot]](https://github.com/apps/renovate) (#8)
